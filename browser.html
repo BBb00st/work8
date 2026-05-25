@@ -1,0 +1,18 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>Визначення браузера</TITLE>
+</HEAD>
+<BODY>
+    Яка версія браузера?<br>
+    Відповідь: <b>
+    
+    <?php
+        $br = getenv("HTTP_USER_AGENT");
+        echo $br;
+    ?>
+    
+    </b>
+    <p>Дякую за інформацію!</p>
+</BODY>
+</HTML>

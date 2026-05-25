@@ -1,0 +1,20 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Форма підписки GET</title>
+</head>
+<body>
+<h2>Форма для підписки на журнал CHIP (Метод GET)</h2>
+<form action="processing_get.php" method="GET">
+    Ім'я <input type="text" name="first_name" value="Введіть Ваше ім'я"><br>
+    Прізвище <input type="text" name="last_name"><br>
+    E-mail <input type="text" name="email"><br><p>
+    Виберіть форму оплати:<br>
+    <input type="radio" name="plata" value="готівка" checked>готівка<br>
+    <input type="radio" name="plata" value="переказ">переказ<br>
+    <input type="radio" name="plata" value="web-money">web-money<br>
+    <input type="submit" value="Відправити">
+    <input type="reset" value="Скасувати">
+</form>
+</body>
+</html>
